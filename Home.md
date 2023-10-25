@@ -6,3 +6,4 @@ We started our lit review which is located in a folder in the discussions tab.
 
 We accomplished finishing the contract and beginning to divide up our lit review. 
 
+10/20/23 - we got access to our data, unzipped the zip files, and uploaded the data to our shared OneDrive
