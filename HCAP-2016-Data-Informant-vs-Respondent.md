@@ -15,4 +15,10 @@ On page 7 of the SPS, you can see the 20 cognition tasks the Respondent had to f
 
 ## Login for HCAP
 username: srhaber@syr.edu
+
 password: Diop04
+
+## Stata Do Files 
+Do file for informant data:
+
+Do file for respondent data:
