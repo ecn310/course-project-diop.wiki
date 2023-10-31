@@ -19,6 +19,8 @@ username: srhaber@syr.edu
 password: Diop04
 
 ## Stata Do Files 
-Do file for informant data:
+Do file for informant data: [HC16HP_1.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_I.do)
 
-Do file for respondent data:
+Do file for respondent data: [HC16HP_R.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_R.do)
+
+Note: both of these can also be found on the main page of our group repo 
