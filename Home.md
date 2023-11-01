@@ -3,6 +3,7 @@ Welcome to the course-project-diop wiki!
 ## Master Documentation
 | Date | Description | Related Files/Links |
 |------|-------------|---------------|
+| 9/17/23 | Professor Buzard created a discussion with the guidance from Professor Flores-Lagunes | [Guidance Discussion](https://github.com/ecn310/course-project-diop/discussions/2) |
 | 9/22/23 | We finished the team contract (pending Ixora's signature), started our literature reviews (located in the discussion tab), and began to divide up our lit reviews | [Team Contract](https://github.com/ecn310/course-project-diop/blob/main/team_contract.md) |
 | 9/27/23 | We turned in our literature review | [Literature Review](https://github.com/ecn310/course-project-diop/discussions/3) |
 | 10/4/23 | We began working on our casual diagrams | [Causal Diagrams](https://github.com/ecn310/exercises/discussions/7#discussioncomment-7190814) |
