@@ -10,3 +10,4 @@ Welcome to the course-project-diop wiki!
 | 10/18/23 | We began working on the hypothesis workshop | [Hypothesis Workshop](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319269) |
 | 10/20/23 | We got access to our data, unzipped the zip files and uploaded the data to our shared OneDrive | |
 | 10/25/23 | Our hypothesis workshop was completed for today's class | [Hypothesis Workshop](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319269) |
+| 10/31/23 | The Stata do files from the HCAP 2016 dataset for the informant and respondent data were uploaded to GitHub | [HC16HP_1.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_I.do) [HC16HP_R.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_R.do) |
