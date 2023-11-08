@@ -1,7 +1,7 @@
 Welcome to the course-project-diop wiki!
 
 ## Master Documentation
-| Description | Related Files/Links |
+| Files/Links | Description |
 |-------------|---------------|
 |Initial Steps|
 [Guidance Discussion](https://github.com/ecn310/course-project-diop/discussions/2) | Professor Buzard created a discussion with the guidance from Professor Flores-Lagunes | 
