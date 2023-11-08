@@ -16,3 +16,4 @@ Welcome to the course-project-diop wiki!
 [Hypothesis Workshop](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319269) | We began working on the hypothesis workshop | 
 | [New Data](https://hrsdata.isr.umich.edu/data-products/2016-rand-hrs-fat-file)  |[Addtional](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3193875/) | 
 [HC16HP_1.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_I.do), [HC16HP_R.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_R.do) | The Stata do files from the HCAP 2016 dataset for the informant and respondent data were uploaded to GitHub | 
+| [2016_RAND_HRS.do](https://github.com/ecn310/course-project-diop/blob/main/2016_RAND_HRS.do) | The Stata do file for the 2016 RAND HRS dataset (the new dataset) |
