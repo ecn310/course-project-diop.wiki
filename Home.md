@@ -14,6 +14,7 @@ Welcome to the course-project-diop wiki!
 || We got access to our data, unzipped the zip files and uploaded the data to our shared OneDrive | 
  [Stream of Consciousness](https://github.com/ecn310/course-project-diop/issues/5) | Our hypothesis workshop was completed for today's class, we created an issue to contain our "daily stream of consciousness"  | 
 [Hypothesis Workshop](https://github.com/ecn310/exercises/discussions/11#discussioncomment-7319269) | We began working on the hypothesis workshop | 
-| [New Data](https://hrsdata.isr.umich.edu/data-products/2016-rand-hrs-fat-file)  |[Additional](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3193875/) | 
 [HC16HP_1.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_I.do), [HC16HP_R.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_R.do) | The Stata do files from the HCAP 2016 dataset for the informant and respondent data were uploaded to GitHub | 
 | [2016_RAND_HRS.do](https://github.com/ecn310/course-project-diop/blob/main/2016_RAND_HRS.do) | The Stata do file for the 2016 RAND HRS dataset (the new dataset) |
+| [RAND HRS Overview](https://hrsdata.isr.umich.edu/data-products/2016-rand-hrs-fat-file)  | This is the HRS website, where the 2016 RAND HRS dataset came from. We found this through the bibliography of Professor Flores-Lagunes' paper |
+|[Education/Dementia Study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3193875/) | This is a study that was done with the purpose of reviewing the relationship between education and dementia |
