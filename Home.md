@@ -19,3 +19,4 @@ Welcome to the course-project-diop wiki!
 | [RAND HRS Overview](https://hrsdata.isr.umich.edu/data-products/2016-rand-hrs-fat-file)  | This is the HRS website, where the 2016 RAND HRS dataset came from. We found this through the bibliography of Professor Flores-Lagunes' paper |
 | [2016 RAND HRS Codebook](https://hrs.isr.umich.edu/sites/default/files/meta/2016/core/codebook/h16_00.html) | This is the codebook for the 2016 RAND HRS dataset |
 |[Education/Dementia Study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3193875/) | This is a study that was done with the purpose of reviewing the relationship between education and dementia |
+| [Variable Discussion](https://github.com/ecn310/course-project-diop/discussions/13) | This is the discussion for the variables we think we will need/want to use |
