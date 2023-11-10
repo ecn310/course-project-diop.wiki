@@ -17,4 +17,5 @@ Welcome to the course-project-diop wiki!
 [HC16HP_1.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_I.do), [HC16HP_R.do](https://github.com/ecn310/course-project-diop/blob/main/HC16HP_R.do) | The Stata do files from the HCAP 2016 dataset for the informant and respondent data were uploaded to GitHub | 
 | [2016_RAND_HRS.do](https://github.com/ecn310/course-project-diop/blob/main/2016_RAND_HRS.do) | The Stata do file for the 2016 RAND HRS dataset (the new dataset) |
 | [RAND HRS Overview](https://hrsdata.isr.umich.edu/data-products/2016-rand-hrs-fat-file)  | This is the HRS website, where the 2016 RAND HRS dataset came from. We found this through the bibliography of Professor Flores-Lagunes' paper |
+| [2016 RAND HRS Codebook](https://hrs.isr.umich.edu/sites/default/files/meta/2016/core/codebook/h16_00.html) | This is the codebook for the 2016 RAND HRS dataset |
 |[Education/Dementia Study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3193875/) | This is a study that was done with the purpose of reviewing the relationship between education and dementia |
