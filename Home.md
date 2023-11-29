@@ -21,7 +21,7 @@ Welcome to the course-project-diop wiki!
 |[Education/Dementia Study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3193875/) | This is a study that was done with the purpose of reviewing the relationship between education and dementia |
 | [Variable Discussion](https://github.com/ecn310/course-project-diop/discussions/13) | This is the discussion for the variables we think we will need/want to use |
 | **Descriptive Statistics** |  |
-| [CSID Score](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7470328) | This is the descriptive statistic that Luke created which applies to the 2016 HCAP dataset |
+| [CSID Score](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7470328) (https://github.com/ecn310/exercises/discussions/13#discussioncomment-7709374) | This is the descriptive statistic that Luke created which applies to the 2016 HCAP dataset |
 | [Animal Naming Score](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7470369) | This is the descriptive statistic that Sophie created which applies to the 2016 HCAP dataset |
 | [Respondent Age](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7513235) | This is the descriptive statistic that Abigail created which applies to the 2016 HCAP dataset |
 | [Charts and Graphs](https://github.com/ecn310/course-project-diop/issues/14) | This is an issue created to house all of the charts and graphs we develop/create |
