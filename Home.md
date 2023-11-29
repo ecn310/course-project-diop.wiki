@@ -6,7 +6,7 @@ Welcome to the course-project-diop wiki!
 |**Initial Steps**|
 [Guidance Discussion](https://github.com/ecn310/course-project-diop/discussions/2) | Professor Buzard created a discussion with the guidance from Professor Flores-Lagunes | 
 [Team Contract](https://github.com/ecn310/course-project-diop/blob/main/team_contract.md) | We finished the team contract, started our literature reviews (located in the discussion tab), and began to divide up our lit reviews | [Team Contract](https://github.com/ecn310/course-project-diop/blob/main/team_contract.md) |
-|**Work During the Process**|
+|**Work Progression**|
 [Literature Review](https://github.com/ecn310/course-project-diop/discussions/3) | We turned in our literature review | [Literature Review]
 [Causal Diagrams](https://github.com/ecn310/exercises/discussions/7#discussioncomment-7190814) | We began working on our casual diagrams |
 [Issues](https://github.com/ecn310/course-project-diop/issues) | We began our task documentation using issues | 
