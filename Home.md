@@ -25,4 +25,6 @@ Welcome to the course-project-diop wiki!
 | [CSID Score](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7470328)  | This is the descriptive statistic that Luke created which applies to the 2016 HCAP dataset |
 | [Animal Naming Score](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7470369) | This is the descriptive statistic that Sophie created which applies to the 2016 HCAP dataset |
 | [Respondent Age](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7513235) | This is the descriptive statistic that Abigail created which applies to the 2016 HCAP dataset |
-| [Charts and Graphs](https://github.com/ecn310/course-project-diop/issues/14) | This is an issue created to house all of the charts and graphs we develop/create |
+| [Charts and Graphs](https://github.com/ecn310/course-project-diop/issues/14) | This is an issue created to house all of the charts and graphs we develop/create | 
+|Final Report| Plans for Wednesday ...|
+Documents
