@@ -29,4 +29,4 @@ Welcome to the course-project-diop wiki!
 |**Final Report**| Plans for Wednesday ...|
 | [Plan for final submission](https://github.com/ecn310/exercises/discussions/15#discussioncomment-7713690) | This is our plan for our final submission, which is located under a discussion on the exercise repo. We will update this as needed |
 |**Documents**| |
-|Finalized Literature Review || The concise version of the literature review and references|
+| [Finalized Literature Review](https://github.com/ecn310/course-project-diop/issues/17#issue-2032033505)| The concise version of the literature review and references|
