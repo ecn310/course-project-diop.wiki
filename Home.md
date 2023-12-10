@@ -28,6 +28,7 @@ Welcome to the course-project-diop wiki!
 | [Charts and Graphs](https://github.com/ecn310/course-project-diop/issues/14) | This is an issue created to house all of the charts and graphs we develop/create | 
 |**Final Report**| Plans for Wednesday ...|
 | [Plan for final submission](https://github.com/ecn310/exercises/discussions/15#discussioncomment-7713690) | This is our plan for our final submission, which is located under a discussion on the exercise repo. We will update this as needed |
+| [Documentation plan](https://github.com/ecn310/course-project-diop/issues/16#issuecomment-1849046899) | This is our documentation, located under the issues tab. We will update this as needed |
 |**Documents**| |
 | [Finalized Literature Review](https://github.com/ecn310/course-project-diop/issues/17#issue-2032033505)| The concise version of the literature review and references|
 | [Presentation Slides](https://docs.google.com/presentation/d/1v6bA08ajd_omfB-QAPVpnGFdNyMT1p6mQOfAsafiPZs/edit?usp=sharing) | Here are the slides for our presentation on Dec. 8 |
