@@ -31,4 +31,5 @@ Welcome to the course-project-diop wiki!
 | [Documentation plan](https://github.com/ecn310/course-project-diop/issues/16#issuecomment-1849046899) | This is our documentation, located under the issues tab. We will update this as needed |
 |**Documents**| |
 | [Finalized Literature Review](https://github.com/ecn310/course-project-diop/issues/17#issue-2032033505)| The concise version of the literature review and references|
+| [Hypothesis/Theory](https://github.com/ecn310/course-project-diop/issues/18#issuecomment-1859252410) | This is the most recent version of the hypothesis/theory section of the final report |
 | [Presentation Slides](https://docs.google.com/presentation/d/1v6bA08ajd_omfB-QAPVpnGFdNyMT1p6mQOfAsafiPZs/edit?usp=sharing) | Here are the slides for our presentation on Dec. 8 |
