@@ -26,7 +26,7 @@ Welcome to the course-project-diop wiki!
 | [Animal Naming Score](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7470369) | This is the descriptive statistic that Sophie created which applies to the 2016 HCAP dataset |
 | [Respondent Age](https://github.com/ecn310/exercises/discussions/13#discussioncomment-7513235) | This is the descriptive statistic that Abigail created which applies to the 2016 HCAP dataset |
 | [Charts and Graphs](https://github.com/ecn310/course-project-diop/issues/14) | This is an issue created to house all of the charts and graphs we develop/create | 
-|**Final Report**| Plans for Wednesday ...|
+|**Final Report**| |
 | [Plan for final submission](https://github.com/ecn310/exercises/discussions/15#discussioncomment-7713690) | This is our plan for our final submission, which is located under a discussion on the exercise repo. We will update this as needed |
 | [Documentation plan](https://github.com/ecn310/course-project-diop/issues/16#issuecomment-1849046899) | This is our documentation, located under the issues tab. We will update this as needed |
 |**Documents**| |
